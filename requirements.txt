@@ -1,0 +1,21 @@
+
+torch
+torchvision
+torchaudio
+numpy
+pandas
+matplotlib
+scikit-learn
+wordcloud
+ipywidgets
+regex
+unidecode
+tldextract
+requests
+beautifulsoup4
+instaloader
+playwright
+gensim
+# Optional for social_tokens_collector.py:
+snscrape
+facebook-scraper
