@@ -20,6 +20,8 @@ python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 # (optional) install sherlock/maigret/holehe as CLI tools
+# (optional) for assoc_expander.py install word embedding helpers:
+# pip install "gensim>=4.3" "scipy>=1.11,<1.12"
 ```
 
 ## Usage

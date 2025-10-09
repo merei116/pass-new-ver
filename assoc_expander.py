@@ -128,8 +128,15 @@ class AnyVectors:
         self._load()
 
     def _load(self):
-        from gensim.models import KeyedVectors, FastText
-        from gensim.models.fasttext import load_facebook_vectors
+        try:
+            from gensim.models import KeyedVectors, FastText
+            from gensim.models.fasttext import load_facebook_vectors
+        except ImportError as exc:
+            raise RuntimeError(
+                "gensim is required to load embeddings. "
+                "Install optional dependencies with: "
+                "pip install \"gensim>=4.3\" \"scipy>=1.11,<1.12\""
+            ) from exc
         p = self.path
         # 1) пробуем facebook fastText .bin (лучший вариант)
         try:

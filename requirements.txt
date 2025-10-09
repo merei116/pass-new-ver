@@ -15,7 +15,10 @@ requests
 beautifulsoup4
 instaloader
 playwright
-gensim
+# Optional for assoc_expander.py (needs external embeddings)
+# Install manually if you plan to expand associations:
+#   pip install "gensim>=4.3" "scipy>=1.11,<1.12"
+
 # Optional for social_tokens_collector.py:
 snscrape
 facebook-scraper
